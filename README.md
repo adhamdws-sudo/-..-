@@ -23,7 +23,7 @@ Video Plus هو تطبيق Android اجتماعي لمشاركة الفيديو�
 - Java
 - Android XML
 - Android SDK
-- Gradle
+- Gradl
 - Firebase Authentication
 - Firebase Cloud Firestore
 - Firebase Storage
@@ -31,7 +31,10 @@ Video Plus هو تطبيق Android اجتماعي لمشاركة الفيديو�
 - Android Media3 ExoPlayer
 - GitHub Actions
 
-📱 معلومات التطبيق
+📱 معلومات التطبيق 
+
+
+
 
 الخاصية| القيمة
 اسم التطبيق| Video Plus
